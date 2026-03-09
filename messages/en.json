@@ -1,0 +1,182 @@
+{
+    "Navbar": {
+        "home": "Home",
+        "history": "History",
+        "culture": "Culture",
+        "techThinking": "Tech Thinking",
+        "consultant": "Dialogue",
+        "openMenu": "Open Menu",
+        "closeMenu": "Close Menu"
+    },
+    "Hero": {
+        "badge": "Making Research Procurement Simple",
+        "titleLine1": "Building the",
+        "titleLine2": "Digital Ecosystem for Science",
+        "description": "Starting with research procurement, we connect suppliers, institutes, and labs to build the 'Meituan of Science', creating a closed-loop research service ecosystem.",
+        "btnTech": "Explore Tech Thinking",
+        "btnHistory": "View History",
+        "features": {
+            "global": {
+                "title": "Global Vision",
+                "desc": "Connecting global research resources"
+            },
+            "tech": {
+                "title": "Tech Driven",
+                "desc": "Next.js extreme performance"
+            },
+            "data": {
+                "title": "Data Intelligence",
+                "desc": "Precise matching of needs"
+            }
+        }
+    },
+    "History": {
+        "title": "Our Journey",
+        "subtitle": "From startup to industry leader, every step is solid.",
+        "events": [{
+                "year": "2015",
+                "title": "Founded",
+                "description": "Established in Guangzhou, focusing on research procurement services."
+            },
+            {
+                "year": "2017",
+                "title": "Platform Launch",
+                "description": "RJ Market 1.0 launched, establishing the initial supply chain for reagents."
+            },
+            {
+                "year": "2019",
+                "title": "Expansion",
+                "description": "Covered South China, serving over 100 universities and institutes."
+            },
+            {
+                "year": "2021",
+                "title": "Tech Upgrade",
+                "description": "Initiated architecture refactoring, adopting modern frontend stack for better UX."
+            },
+            {
+                "year": "2023",
+                "title": "National Layout",
+                "description": "Expanded to major research cities across China, establishing local logistics centers."
+            },
+            {
+                "year": "2024",
+                "title": "Ecosystem Building",
+                "description": "Connecting the full research service chain, moving towards a comprehensive ecosystem."
+            }
+        ]
+    },
+    "Culture": {
+        "title": "Culture",
+        "mission": {
+            "label": "Mission",
+            "text": "Make Research Procurement Simple",
+            "desc": "Dedicated to providing the most efficient and convenient procurement experience for researchers."
+        },
+        "vision": {
+            "label": "Vision",
+            "text": "Build the 'Meituan of Science', creating a complete research service ecosystem",
+            "desc": "Constructing a global supply chain network for research materials."
+        },
+        "values": {
+            "items": [{
+                    "title": "Customer First",
+                    "desc": "We take 'Customer First' as the core criterion for every decision."
+                },
+                {
+                    "title": "Integrity",
+                    "desc": "We take 'Integrity' as the core criterion for every decision."
+                },
+                {
+                    "title": "Embrace Change",
+                    "desc": "We take 'Embrace Change' as the core criterion for every decision."
+                },
+                {
+                    "title": "Innovation",
+                    "desc": "We take 'Continuous Innovation' as the core criterion for every decision."
+                }
+            ]
+        }
+    },
+    "TechThinking": {
+        "badge": "Frontend Lead Perspective",
+        "title": "How Tech Empowers Business?",
+        "subtitle": "We are not just code movers, but creators of business value. Every technical decision carries a deep understanding of the company's strategic goals.",
+        "items": [{
+                "id": "ecosystem",
+                "title": "Ecosystem Building",
+                "businessGoal": "Build the 'Meituan of Science'",
+                "techSolution": "Unified Identity & Micro-Frontend",
+                "description": "More than a procurement platform, we connect suppliers, institutes, and labs. Through unified identity and micro-frontend architecture, we seamlessly integrate multi-party services to build a complete ecosystem."
+            },
+            {
+                "id": "performance",
+                "title": "Performance is Retention",
+                "businessGoal": "Improve retention & conversion",
+                "techSolution": "Next.js SSG + ISR",
+                "description": "Users are often in labs with complex networks. Static generation and incremental updates ensure instant loading, reducing wait times and directly boosting conversion."
+            },
+            {
+                "id": "seo",
+                "title": "SEO & Expansion",
+                "businessGoal": "Brand influence & organic traffic",
+                "techSolution": "SSR + Semantic HTML",
+                "description": "Leveraging Next.js SSR to ensure search engines crawl rich product and news info, improving keyword rankings in the research field."
+            },
+            {
+                "id": "ux",
+                "title": "Immersive Experience",
+                "businessGoal": "Enhance brand quality",
+                "techSolution": "Framer Motion + Tailwind CSS",
+                "description": "Using micro-interactions and smooth transitions to convey a rigorous yet modern brand image, eliminating the boredom of B2B products."
+            }
+        ]
+    },
+    "ConsultantDialogue": {
+        "badge": "Deep Dialogue",
+        "title": "Tech Consultant & Lead Collision",
+        "subtitle": "Insight into the deep logic and business considerations behind our technical choices.",
+        "consultant": "Consultant",
+        "lead": "Frontend Lead",
+        "analysis": "Analysis",
+        "solution": "Solution",
+        "dialogues": [{
+                "id": 1,
+                "question": "How to understand the company's ecosystem strategy from a tech perspective?",
+                "analysis": "RJ Market is not just a procurement platform, but a complete research service ecosystem starting from procurement. Like Meituan connects merchants and users, we connect suppliers, institutes, and labs.",
+                "solution": "Build a one-stop service loop. Through digital capabilities, we connect procurement, approval, inventory, safety, and funding, creating digital infrastructure for research."
+            },
+            {
+                "id": 2,
+                "question": "What core tech capabilities are needed to support the 'Research Ecosystem'?",
+                "analysis": "The essence of an ecosystem is connection and high concurrency. Similar to Meituan, we face challenges of multi-terminal collaboration, strict compliance, and extreme user experience.",
+                "solution": "Solidify four pillars: a stable platform foundation, highly scalable microservice architecture, financial-grade data security compliance, and smooth digital experience tools."
+            },
+            {
+                "id": 3,
+                "question": "What is the core technology in a complex environment with multiple systems?",
+                "analysis": "The core is not stacking features of a single system, but the interconnection of the ecosystem. We have procurement, hazardous chemicals, and lab safety systems; data silos are the biggest pain point.",
+                "solution": "Build an integrated research middle platform. Unify user systems and data standards to achieve cross-system data interoperability and process collaboration, allowing business to be combined and extended like Lego blocks."
+            },
+            {
+                "id": 4,
+                "question": "How to ensure system stability under strict compliance requirements?",
+                "analysis": "Compliance and safety are paramount in research. Any data error could affect funding audits or lab safety, with very low tolerance for error.",
+                "solution": "Establish rigorous R&D specifications and audit mechanisms. From requirements to code deployment, ensure full traceability, strengthen data permission controls and log auditing."
+            },
+            {
+                "id": 5,
+                "question": "As a tech lead, what is the core plan for the next 1-2 years?",
+                "analysis": "In the critical period of moving from platform to ecosystem, we need to solve the problems of 'running stably', 'connecting fully', and 'expanding quickly'.",
+                "solution": "First, make the core platform more stable, faster, and safer; second, fully promote ecosystem connection and system integration; third, use technology to drive business innovation."
+            }
+        ]
+    },
+    "Footer": {
+        "about": "About Us",
+        "contact": "Contact",
+        "join": "Join Us",
+        "privacy": "Privacy Policy",
+        "rights": "© {year} RJ Market. All rights reserved.",
+        "poweredBy": "Empowered by Next.js & Innovative Frontend Engineering"
+    }
+}

@@ -1,10 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CONSULTANT_DIALOGUE } from "@/data";
 import { MessageSquare, User } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 export function ConsultantDialogue() {
+  const t = useTranslations("ConsultantDialogue");
+  const dialogues = t.raw("dialogues") as any[];
+
   return (
     <section id="consultant" className="py-24 bg-zinc-950 relative">
       <div className="container mx-auto px-4 md:px-6">
@@ -16,18 +19,18 @@ export function ConsultantDialogue() {
           className="text-center mb-16"
         >
           <span className="inline-block px-4 py-1.5 rounded-full bg-purple-500/10 text-purple-400 text-sm font-semibold mb-4 border border-purple-500/20">
-            深度对话
+            {t("badge")}
           </span>
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white">
-            技术顾问与负责人的思维碰撞
+            {t("title")}
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto">
-            透过这些对话，洞察我们在技术选型背后的深层逻辑与业务考量。
+            {t("subtitle")}
           </p>
         </motion.div>
 
         <div className="space-y-12 max-w-4xl mx-auto">
-          {CONSULTANT_DIALOGUE.map((dialogue, index) => (
+          {dialogues.map((dialogue, index) => (
             <motion.div
               key={dialogue.id}
               initial={{ opacity: 0, y: 30 }}
@@ -42,7 +45,7 @@ export function ConsultantDialogue() {
                   <div className="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
                     <User className="w-5 h-5 text-purple-400" />
                   </div>
-                  <span className="text-sm font-bold text-purple-400">技术顾问</span>
+                  <span className="text-sm font-bold text-purple-400">{t("consultant")}</span>
                 </div>
                 <h3 className="text-xl font-semibold text-white leading-snug">
                   {dialogue.question}
@@ -55,19 +58,19 @@ export function ConsultantDialogue() {
                   <div className="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center">
                     <MessageSquare className="w-5 h-5 text-blue-400" />
                   </div>
-                  <span className="text-sm font-bold text-blue-400">前端负责人</span>
+                  <span className="text-sm font-bold text-blue-400">{t("lead")}</span>
                 </div>
                 
                 <div className="space-y-4">
                   <div className="p-4 rounded-lg bg-zinc-900 border border-zinc-800/50">
-                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider block mb-2">Analysis</span>
+                    <span className="text-xs font-mono text-zinc-500 uppercase tracking-wider block mb-2">{t("analysis")}</span>
                     <p className="text-zinc-300 text-sm leading-relaxed">
                       {dialogue.analysis}
                     </p>
                   </div>
                   
                   <div className="p-4 rounded-lg bg-blue-900/10 border border-blue-500/10">
-                    <span className="text-xs font-mono text-blue-400/70 uppercase tracking-wider block mb-2">Solution</span>
+                    <span className="text-xs font-mono text-blue-400/70 uppercase tracking-wider block mb-2">{t("solution")}</span>
                     <p className="text-zinc-200 text-sm leading-relaxed font-medium">
                       {dialogue.solution}
                     </p>

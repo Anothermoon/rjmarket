@@ -2,21 +2,32 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Languages } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
-
-const navItems = [
-  { name: "首页", href: "/" },
-  { name: "发展历程", href: "#history" },
-  { name: "企业文化", href: "#culture" },
-  { name: "技术思考", href: "#tech-thinking" },
-  { name: "顾问对话", href: "#consultant" },
-];
+import { useTranslations, useLocale } from "next-intl";
+import { usePathname, useRouter } from "@/i18n/routing";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const t = useTranslations("Navbar");
+  const locale = useLocale();
+  const router = useRouter();
+  const pathname = usePathname();
+
+  const navItems = [
+    { name: t("home"), href: "/" },
+    { name: t("history"), href: "#history" },
+    { name: t("culture"), href: "#culture" },
+    { name: t("techThinking"), href: "#tech-thinking" },
+    { name: t("consultant"), href: "#consultant" },
+  ];
+
+  const toggleLanguage = () => {
+    const nextLocale = locale === "zh" ? "en" : "zh";
+    router.replace(pathname, { locale: nextLocale });
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -51,16 +62,31 @@ export function Navbar() {
               {item.name}
             </Link>
           ))}
+          <button
+            onClick={toggleLanguage}
+            className="flex items-center gap-1 text-sm font-medium text-white/80 hover:text-blue-400 transition-colors ml-4"
+          >
+            <Languages className="w-4 h-4" />
+            {locale === "zh" ? "EN" : "中"}
+          </button>
         </nav>
 
         {/* Mobile Menu Button */}
-        <button
-          className="md:hidden text-white p-2"
-          onClick={() => setIsOpen(!isOpen)}
-          aria-label={isOpen ? "关闭菜单" : "打开菜单"}
-        >
-          {isOpen ? <X /> : <Menu />}
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <button
+            onClick={toggleLanguage}
+            className="text-white/80 hover:text-blue-400 transition-colors"
+          >
+            <Languages className="w-5 h-5" />
+          </button>
+          <button
+            className="text-white p-2"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? t("closeMenu") : t("openMenu")}
+          >
+            {isOpen ? <X /> : <Menu />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Nav */}

@@ -1,9 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TECH_THINKING } from "@/data";
 import { ArrowUpRight, Cpu, LineChart, Shield, Network } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 const icons = {
   ecosystem: Network,
@@ -13,6 +12,9 @@ const icons = {
 };
 
 export function TechThinking() {
+  const t = useTranslations("TechThinking");
+  const items = t.raw("items") as any[];
+
   return (
     <section id="tech-thinking" className="py-24 bg-black relative">
       <div className="container mx-auto px-4 md:px-6">
@@ -24,18 +26,18 @@ export function TechThinking() {
           className="text-center mb-16"
         >
           <span className="inline-block px-4 py-1.5 rounded-full bg-blue-500/10 text-blue-400 text-sm font-semibold mb-4 border border-blue-500/20">
-            前端负责人视角
+            {t("badge")}
           </span>
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white">
-            技术如何赋能业务？
+            {t("title")}
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto">
-            我们不仅仅是代码的搬运工，更是业务价值的创造者。每一个技术决策背后，都承载着对公司战略目标的深刻理解。
+            {t("subtitle")}
           </p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {TECH_THINKING.map((item, index) => {
+          {items.map((item, index) => {
             const Icon = icons[item.id as keyof typeof icons] || Cpu;
             return (
               <motion.div

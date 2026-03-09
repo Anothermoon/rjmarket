@@ -1,10 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TIMELINE_EVENTS } from "@/data";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 export function History() {
+  const t = useTranslations("History");
+  const events = t.raw("events") as any[];
+
   return (
     <section id="history" className="py-24 bg-zinc-950 text-white relative">
       <div className="container mx-auto px-4 md:px-6">
@@ -16,10 +19,10 @@ export function History() {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-600">
-            发展历程
+            {t("title")}
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto">
-            从初创到行业领先，我们每一步都走得坚定。
+            {t("subtitle")}
           </p>
         </motion.div>
 
@@ -28,7 +31,7 @@ export function History() {
           <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500/0 via-blue-500/50 to-blue-500/0 md:-translate-x-1/2" />
 
           <div className="space-y-12">
-            {TIMELINE_EVENTS.map((event, index) => (
+            {events.map((event, index) => (
               <motion.div
                 key={event.year}
                 initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
